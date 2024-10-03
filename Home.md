@@ -1,7 +1,7 @@
 Welcome to the GuineaBigs wiki!
 
 ## Creatures
-* [[Guineapig]]
+* [[Guinea Pigs]]
 
 ## Materials
 * [[Guinea Pellets]]
