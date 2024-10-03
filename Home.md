@@ -1,5 +1,8 @@
 Welcome to the GuineaBigs wiki!
 
+## Creatures
+* [[Guineapig]]
+
 ## Materials
 * [[Guinea Pellets]]
 * [[Carbonite Ingot]]
