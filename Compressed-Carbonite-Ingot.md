@@ -1,0 +1,1 @@
+Compressed Carbonite Ingots are used to make tools, armor, and some blocks
