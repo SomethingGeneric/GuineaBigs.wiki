@@ -1,0 +1,1 @@
+The Guinea Treadmill is a pig sensor, outputting redstone if they're running on it.
